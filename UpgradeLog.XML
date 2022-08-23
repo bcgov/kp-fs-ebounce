@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?><?xml-stylesheet type='text/xsl' href='_UpgradeReport_Files/UpgradeReport.xslt'?><UpgradeLog>
+<Properties><Property Name="Solution" Value="qpupdate">
+</Property><Property Name="Solution File" Value="D:\Dev\Budeget_Subscribe\qpupdate.sln">
+</Property><Property Name="User Options File" Value="D:\Dev\Budeget_Subscribe\qpupdate.suo">
+</Property><Property Name="Date" Value="Thursday, August 13, 2009">
+</Property><Property Name="Time" Value="11:23 AM">
+</Property></Properties><Event ErrorLevel="0" Project="" Source="qpupdate.sln" Description="File successfully backed up as D:\Dev\Budeget_Subscribe\Backup\qpupdate.sln">
+</Event><Event ErrorLevel="0" Project="" Source="qpupdate.suo" Description="File successfully backed up as D:\Dev\Budeget_Subscribe\Backup\qpupdate.suo">
+</Event><Event ErrorLevel="0" Project="qpupdate" Source="qpupdate\qpupdate.vbproj" Description="Project file successfully backed up as D:\Dev\Budeget_Subscribe\Backup\qpupdate\qpupdate.vbproj">
+</Event><Event ErrorLevel="0" Project="qpupdate" Source="qpupdate\HelpDeskDataSet.Designer.vb" Description="File successfully backed up as D:\Dev\Budeget_Subscribe\Backup\qpupdate\HelpDeskDataSet.Designer.vb">
+</Event><Event ErrorLevel="0" Project="qpupdate" Source="qpupdate\Module1.vb" Description="File successfully backed up as D:\Dev\Budeget_Subscribe\Backup\qpupdate\Module1.vb">
+</Event><Event ErrorLevel="0" Project="qpupdate" Source="qpupdate\My Project\AssemblyInfo.vb" Description="File successfully backed up as D:\Dev\Budeget_Subscribe\Backup\qpupdate\My Project\AssemblyInfo.vb">
+</Event><Event ErrorLevel="0" Project="qpupdate" Source="qpupdate\My Project\Application.Designer.vb" Description="File successfully backed up as D:\Dev\Budeget_Subscribe\Backup\qpupdate\My Project\Application.Designer.vb">
+</Event><Event ErrorLevel="0" Project="qpupdate" Source="qpupdate\My Project\Resources.Designer.vb" Description="File successfully backed up as D:\Dev\Budeget_Subscribe\Backup\qpupdate\My Project\Resources.Designer.vb">
+</Event><Event ErrorLevel="0" Project="qpupdate" Source="qpupdate\My Project\Settings.Designer.vb" Description="File successfully backed up as D:\Dev\Budeget_Subscribe\Backup\qpupdate\My Project\Settings.Designer.vb">
+</Event><Event ErrorLevel="0" Project="qpupdate" Source="qpupdate\app.config" Description="File successfully backed up as D:\Dev\Budeget_Subscribe\Backup\qpupdate\app.config">
+</Event><Event ErrorLevel="0" Project="qpupdate" Source="qpupdate\HelpDeskDataSet.xsc" Description="File successfully backed up as D:\Dev\Budeget_Subscribe\Backup\qpupdate\HelpDeskDataSet.xsc">
+</Event><Event ErrorLevel="0" Project="qpupdate" Source="qpupdate\HelpDeskDataSet.xsd" Description="File successfully backed up as D:\Dev\Budeget_Subscribe\Backup\qpupdate\HelpDeskDataSet.xsd">
+</Event><Event ErrorLevel="0" Project="qpupdate" Source="qpupdate\HelpDeskDataSet.xss" Description="File successfully backed up as D:\Dev\Budeget_Subscribe\Backup\qpupdate\HelpDeskDataSet.xss">
+</Event><Event ErrorLevel="0" Project="qpupdate" Source="qpupdate\My Project\Application.myapp" Description="File successfully backed up as D:\Dev\Budeget_Subscribe\Backup\qpupdate\My Project\Application.myapp">
+</Event><Event ErrorLevel="0" Project="qpupdate" Source="qpupdate\My Project\Settings.settings" Description="File successfully backed up as D:\Dev\Budeget_Subscribe\Backup\qpupdate\My Project\Settings.settings">
+</Event><Event ErrorLevel="0" Project="qpupdate" Source="qpupdate\My Project\Resources.resx" Description="File successfully backed up as D:\Dev\Budeget_Subscribe\Backup\qpupdate\My Project\Resources.resx">
+</Event><Event ErrorLevel="0" Project="qpupdate" Source="qpupdate\qpupdate.vbproj" Description="Project converted successfully">
+</Event><Event ErrorLevel="3" Project="qpupdate" Source="qpupdate\qpupdate.vbproj" Description="Converted">
+</Event><Event ErrorLevel="1" Project="QMailClient" Source="..\QMailClient_src\QMailClient.vbproj" Description="Warning: The project file is being backed up to a relative path that differs from the original solution relative path.  The difference in folder hierarchy may create problems in opening or building the backed up solution and project.">
+</Event><Event ErrorLevel="0" Project="QMailClient" Source="..\QMailClient_src\QMailClient.vbproj" Description="Project file successfully backed up as D:\Dev\Budeget_Subscribe\Backup\QMailClient\QMailClient.vbproj">
+</Event><Event ErrorLevel="0" Project="QMailClient" Source="..\QMailClient_src\QMailClient.vbproj.user" Description="Project user file successfully backed up as D:\Dev\Budeget_Subscribe\Backup\QMailClient\QMailClient.vbproj.user">
+</Event><Event ErrorLevel="0" Project="QMailClient" Source="..\QMailClient_src\AssemblyInfo.vb" Description="File successfully backed up as D:\Dev\Budeget_Subscribe\Backup\QMailClient\AssemblyInfo.vb">
+</Event><Event ErrorLevel="0" Project="QMailClient" Source="..\QMailClient_src\EMail.vb" Description="File successfully backed up as D:\Dev\Budeget_Subscribe\Backup\QMailClient\EMail.vb">
+</Event><Event ErrorLevel="0" Project="QMailClient" Source="..\QMailClient_src\MailAttachment.vb" Description="File successfully backed up as D:\Dev\Budeget_Subscribe\Backup\QMailClient\MailAttachment.vb">
+</Event><Event ErrorLevel="0" Project="QMailClient" Source="..\QMailClient_src\POP3Client.vb" Description="File successfully backed up as D:\Dev\Budeget_Subscribe\Backup\QMailClient\POP3Client.vb">
+</Event><Event ErrorLevel="0" Project="QMailClient" Source="..\QMailClient_src\SMTPClient.vb" Description="File successfully backed up as D:\Dev\Budeget_Subscribe\Backup\QMailClient\SMTPClient.vb">
+</Event><Event ErrorLevel="0" Project="QMailClient" Source="..\QMailClient_src\QMailClient.vbproj" Description="Project converted successfully">
+</Event><Event ErrorLevel="3" Project="QMailClient" Source="..\QMailClient_src\QMailClient.vbproj" Description="Converted">
+</Event><Event ErrorLevel="0" Project="" Source="qpupdate.sln" Description="Solution converted successfully">
+</Event><Event ErrorLevel="3" Project="" Source="qpupdate.sln" Description="Converted">
+</Event><Event ErrorLevel="0" Project="qpupdate" Source="qpupdate\qpupdate.vbproj" Description="Scan complete: Upgrade not required for project files.">
+</Event><Event ErrorLevel="0" Project="QMailClient" Source="..\QMailClient_src\QMailClient.vbproj" Description="Scan complete: Upgrade not required for project files.">
+</Event></UpgradeLog>
