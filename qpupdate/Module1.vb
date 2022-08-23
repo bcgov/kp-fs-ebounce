@@ -23,6 +23,8 @@ Module Module1
     Dim eDomain As String
     Dim eAddress As String
 
+    Dim eServUrl As String
+
     Sub Main()
         Console.WriteLine("Checking for FoodSafe Bounced Emails")
 
@@ -51,6 +53,8 @@ Module Module1
         eDomain = RegexCapture(fileContents, "eDomain=""(.*?)""")
         eAddress = RegexCapture(fileContents, "eAddress=""(.*?)""")
 
+        eServUrl = RegexCapture(fileContents, "eServUrl=""(.*?)""")
+
     End Sub
 
     Function Check_EMail()
@@ -64,10 +68,11 @@ Module Module1
 
         service.Credentials = New NetworkCredential(eUser, ePass, eDomain)
 
-        service.Credentials = New NetworkCredential("<SET_EUSER>", "<SET_USER_PASS>")
+        'service.Credentials = New NetworkCredential("<SET_EUSER>", "<SET_USER_PASS>")
 
         'service.AutodiscoverUrl(eAddress)
-        service.Url = New Uri("https://qpmailserv.qp.gov.bc.ca/EWS/Exchange.asmx")
+        'service.Url = New Uri("https://qpmailserv.qp.gov.bc.ca/EWS/Exchange.asmx")
+        service.Url = New Uri(eServUrl)
 
         Dim findResults As FindItemsResults(Of Item) = service.FindItems(WellKnownFolderName.Inbox, New ItemView(10))
 
@@ -145,7 +150,8 @@ Module Module1
 
         Dim cnnDB As New SqlConnection()
 
-        cnnDB.ConnectionString = "Data Source=" & SQLServer & ";Initial Catalog=" & SQLCatalog & ";Integrated Security=True"
+        'cnnDB.ConnectionString = "Data Source=" & SQLServer & ";Initial Catalog=" & SQLCatalog & ";Integrated Security=True"
+        cnnDB.ConnectionString = "Data Source=" & SQLServer & ";Initial Catalog=" & SQLCatalog & ";User ID=" & SQLUser & ";Password=" & SQLPass
 
         cnnDB.Open()
 
